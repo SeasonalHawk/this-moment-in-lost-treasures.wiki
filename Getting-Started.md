@@ -15,11 +15,13 @@ cd this-moment-in-lost-treasures
 pnpm install
 ```
 
-Create `.env.local` with your API keys:
+Create `.env.local` with your API keys and access PIN:
 
 ```env
 ANTHROPIC_API_KEY=your-anthropic-key
 ELEVENLABS_API_KEY=your-elevenlabs-key
+SESSION_SECRET=a-random-string-at-least-32-characters-long
+APP_ACCESS_PIN=12345678
 ```
 
 ## Run

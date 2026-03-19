@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Authentication](Authentication)
 - [Architecture](Architecture)
 - [Prompt Engineering](Prompt-Engineering)
 - [API Reference](API-Reference)

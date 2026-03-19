@@ -1,5 +1,14 @@
 # Security
 
+## PIN Authentication
+
+The app is gated behind an 8-digit PIN using iron-session encrypted cookies. See the [Authentication](Authentication) page for full details.
+
+- Client-side `<AuthProvider>` gates the UI
+- Server-side `requireAuth()` guards all API routes (401 without valid session)
+- 5 failed attempts per IP triggers 15-minute lockout
+- Timing-safe PIN comparison (`crypto.timingSafeEqual`)
+
 ## API Key Protection
 
 Both Anthropic and ElevenLabs keys are stored in `.env.local` (gitignored) and only accessed in server-side API routes. The browser never sees the keys.
