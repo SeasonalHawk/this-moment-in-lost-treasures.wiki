@@ -42,7 +42,7 @@ API call without cookie → requireAuth() returns null → 401 Unauthorized
 
 ```env
 SESSION_SECRET=a-random-string-at-least-32-characters-long
-APP_ACCESS_PIN=12345678
+APP_ACCESS_PIN=your-8-digit-pin
 ```
 
 - `SESSION_SECRET`: Encrypts the iron-session cookie. Must be 32+ characters.
