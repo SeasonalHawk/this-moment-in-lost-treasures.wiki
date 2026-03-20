@@ -4,7 +4,7 @@
 
 - Core storytelling engine with 20 treasure genres
 - Streaming pipeline (Claude Haiku + ElevenLabs Flash)
-- Voyagers!-themed background music with professional fade-in/out
+- Atmospheric background music with professional fade-in/out
 - System-controlled UI choreography (persistent DOM, locked Collapsible)
 - Per-request cost transparency
 - Professional branding (favicons, PWA, OG/Twitter metadata)

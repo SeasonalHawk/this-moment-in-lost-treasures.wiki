@@ -24,7 +24,7 @@ An AI-powered lost treasures storytelling app that uncovers the most outlandish 
 | Styling | Tailwind CSS 4 |
 | AI Storytelling | Anthropic Claude API (`claude-haiku-4-5-20251001`) |
 | Voice Narration | ElevenLabs TTS API (Adam voice, Flash v2.5) |
-| Background Music | Voyagers!-themed ambient soundtrack |
+| Background Music | Atmospheric ambient soundtrack (Chronostream Runner) |
 | Calendar | react-day-picker, date-fns |
 | Testing | Vitest, React Testing Library |
 | Prompt Framework | Kajiro IQ Pro |
